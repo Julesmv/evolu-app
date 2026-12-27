@@ -1,5 +1,5 @@
-const CACHE='evolu-v1.2-1';
-const FILES=['./','./index.html','./style.css','./content.js','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE='evolu-v1.3-1';
+const FILES=['./','./index.html','./style.css?v=13','./content.js?v=13','./app.js?v=13','./accounts.js?v=13','./config.js?v=13','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('evolu-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{let r=event.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;if(r.mode==='navigate'){event.respondWith(fetch(r).catch(()=>caches.match('./index.html')));return}event.respondWith(caches.match(r).then(c=>c||fetch(r)))});
+self.addEventListener('fetch',event=>{let r=event.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;if(new URL(r.url).pathname.endsWith('/config.js')){event.respondWith(fetch(r,{cache:'no-store'}).then(async res=>{if(res.ok){let c=await caches.open(CACHE);await c.put(r,res.clone())}return res}).catch(()=>caches.match(r)));return}if(r.mode==='navigate'){event.respondWith(fetch(r).catch(()=>caches.match('./index.html')));return}event.respondWith(caches.match(r).then(c=>c||fetch(r)))});

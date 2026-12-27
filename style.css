@@ -29,3 +29,24 @@
 .guided-steps p{margin:0 0 8px;color:var(--ink);line-height:1.55}
 .step-work{background:var(--violet-light);color:#4237a0;border-radius:8px;padding:9px;font-weight:700;overflow-wrap:anywhere}
 @media(max-width:350px){.tutor-actions{grid-template-columns:1fr}.lesson-terms>div{grid-template-columns:1fr;gap:3px}}
+
+/* V1.3 – private student area / separate administration */
+.account-screen .sidebar{display:none!important}
+.account-screen .shell{display:block;max-width:100%;width:100%;margin:0}
+.account-screen main{margin:0 auto!important;padding:24px 16px 60px!important;max-width:850px;width:100%}
+.account-login{max-width:440px;margin:clamp(20px,8vh,85px) auto;padding:clamp(20px,5vw,34px);border:1px solid var(--line);border-radius:var(--r);background:white;box-shadow:var(--shadow)}
+.account-login h1{margin:20px 0 10px}
+.account-login form{margin:24px 0}
+.account-login input{width:100%}
+.account-brand{display:flex;align-items:center;gap:12px;font-size:29px;letter-spacing:-1px}
+.account-brand .logo{display:grid;place-items:center;background:var(--violet);color:white}
+.account-admin .card{margin:16px 0}
+.account-admin form input:not([type=checkbox]),.account-admin form select,.account-admin form textarea{width:100%}
+.account-admin summary{font-weight:700;cursor:pointer}
+.account-admin form button{margin-top:10px}
+.account-tools{position:fixed;top:12px;right:16px;z-index:11;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 8px;box-shadow:var(--shadow)}
+.account-tools[hidden]{display:none!important}
+.account-tools span{font-size:11px;color:var(--muted);max-width:180px}
+.account-tools button{font-size:12px;min-height:36px;padding:7px 9px}
+body:not(.account-screen) main{padding-top:74px}
+@media(max-width:760px){.account-tools{position:relative;top:auto;right:auto;justify-content:flex-end;flex-wrap:wrap;margin:8px 13px}.account-tools span{flex:1;max-width:100%}body:not(.account-screen) main{padding-top:12px}.account-screen main{padding-top:24px!important}}
