@@ -50,3 +50,9 @@
 .account-tools button{font-size:12px;min-height:36px;padding:7px 9px}
 body:not(.account-screen) main{padding-top:74px}
 @media(max-width:760px){.account-tools{position:relative;top:auto;right:auto;justify-content:flex-end;flex-wrap:wrap;margin:8px 13px}.account-tools span{flex:1;max-width:100%}body:not(.account-screen) main{padding-top:12px}.account-screen main{padding-top:24px!important}}
+
+/* Évolu 2.0 — curriculum and mini-labs */
+.subject-filters{flex-wrap:wrap;margin-bottom:24px;gap:8px}.subject-filters button{font-size:.9rem;padding:10px 14px}
+.curriculum-group{margin:24px 0}.curriculum-group h2{margin-bottom:12px}
+.curriculum-chapter{padding:14px 16px;margin-bottom:10px}.curriculum-chapter summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none}.curriculum-chapter summary::-webkit-details-marker{display:none}.curriculum-chapter summary:before{content:'›';font-size:1.5rem;color:#5650bc}.curriculum-chapter[open] summary:before{transform:rotate(90deg)}.curriculum-chapter summary div{flex:1}.curriculum-chapter summary h3{margin:0;font-size:1rem}.curriculum-chapter[open] .stack{margin-top:12px}.curriculum-chapter .mission{box-shadow:none}
+.experiment{margin-top:16px}.experiment label{display:block;margin:12px 0}.experiment-result{border-radius:12px;padding:16px;background:#e7e5fa;color:#282358;font-size:1.1rem;font-weight:700}
