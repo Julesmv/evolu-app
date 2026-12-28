@@ -93,3 +93,6 @@ body:not(.account-screen) main{padding-top:74px}
 @media(max-width:420px){.ped-data{grid-template-columns:1fr}.ped-steps>li{padding:10px}.ped-formula,.ped-substitution,.ped-result{padding:9px}.ped-flow{flex-direction:column;align-items:stretch}.ped-flow>.ped-arrow{align-self:center;transform:rotate(90deg)}.ped-tile{flex:0 0 auto}.ped-map{font-size:16px}}
 .ped-bindings{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;margin-top:7px}
 .ped-bindings>span{display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #ded9fa;border-radius:7px;padding:4px 6px;overflow-wrap:anywhere}
+/* V2.2 — remember a student session on a personal device */
+.account-login .remember-session{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-weight:650}
+.account-login .remember-session input[type=checkbox]{flex:0 0 19px;width:19px;height:19px;margin:0}
