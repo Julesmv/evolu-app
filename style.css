@@ -56,3 +56,40 @@ body:not(.account-screen) main{padding-top:74px}
 .curriculum-group{margin:24px 0}.curriculum-group h2{margin-bottom:12px}
 .curriculum-chapter{padding:14px 16px;margin-bottom:10px}.curriculum-chapter summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none}.curriculum-chapter summary::-webkit-details-marker{display:none}.curriculum-chapter summary:before{content:'›';font-size:1.5rem;color:#5650bc}.curriculum-chapter[open] summary:before{transform:rotate(90deg)}.curriculum-chapter summary div{flex:1}.curriculum-chapter summary h3{margin:0;font-size:1rem}.curriculum-chapter[open] .stack{margin-top:12px}.curriculum-chapter .mission{box-shadow:none}
 .experiment{margin-top:16px}.experiment label{display:block;margin:12px 0}.experiment-result{border-radius:12px;padding:16px;background:#e7e5fa;color:#282358;font-size:1.1rem;font-weight:700}
+/* V2.1 — correspondance visuelle entre données, relation et calcul */
+.ped-example {margin:12px 0 18px;min-width:0}
+.ped-scenario {font-size:16px;font-weight:650;line-height:1.5}
+.ped-goal {margin:9px 0 16px;padding:10px 12px;border-left:4px solid var(--violet);background:#f1efff;border-radius:0 10px 10px 0;line-height:1.5}
+.ped-example h4 {font-size:15px;margin:19px 0 9px}
+.ped-data {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ped-datum {padding:10px;background:#fff;border:1px solid #dfdfe7;border-radius:12px;min-width:0}
+.ped-map {display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:17px;overflow-wrap:anywhere}
+.math-role {color:#4c429c;background:#efebff;padding:2px 5px;border-radius:5px;font-weight:750}
+.math-role.horizontal {color:#08656d;background:#e0f4f4}
+.math-role.vertical {color:#984012;background:#fff0df}
+.ped-arrow {color:#77768a;font-weight:800;font-size:18px}
+.ped-meaning {font-size:13px;color:var(--muted);margin-top:5px;line-height:1.45;overflow-wrap:anywhere}
+.ped-diagram {margin:14px 0;background:#fff;border:1px solid #dedee5;border-radius:14px;padding:10px;min-width:0}
+.ped-diagram svg {display:block;width:100%;max-height:300px}
+.ped-caption {font-size:13px;line-height:1.55;color:var(--muted);margin:6px 0}
+.ped-flow {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
+.ped-tile {display:grid;gap:4px;flex:1 1 80px;min-width:0;background:#f4f3fa;border-radius:10px;text-align:center;padding:9px 6px;overflow-wrap:anywhere}
+.ped-tile strong {font-size:15px;color:var(--violet)}
+.ped-tile small {font-size:11px;line-height:1.3}
+.ped-steps {list-style:none;display:grid;gap:14px;margin:0;padding:0}
+.ped-steps>li {padding:13px;background:#fff;border:1px solid #dfdfe7;border-radius:14px;min-width:0}
+.ped-step-title {display:flex;align-items:center;gap:8px;font-size:16px;margin-bottom:9px;line-height:1.3}
+.ped-step-title .step-number {flex-shrink:0}
+.ped-steps p {line-height:1.6;margin:5px 0 12px;font-size:15px}
+.ped-formula,.ped-substitution,.ped-result {padding:10px 12px;border-radius:9px;overflow-wrap:anywhere}
+.ped-formula {background:#f0edff;color:#423b91}
+.ped-substitution {background:#f4f4f7;color:var(--ink)}
+.ped-result {background:#e5f4ee;color:#145e4e}
+.ped-steps small {display:block;font-size:11px;text-transform:uppercase;letter-spacing:.6px;font-weight:750;color:inherit;margin-bottom:4px}
+.ped-formula>div,.ped-substitution>div,.ped-result>div {font-size:17px;font-weight:700;line-height:1.6;white-space:normal}
+.ped-down {text-align:center;line-height:1.25;font-size:20px;font-weight:700;color:#77768a}
+.ped-memo {background:#fff;padding:12px;border:1px solid #dfdfe7;border-radius:12px;margin:14px 0}
+.ped-memo summary {cursor:pointer;color:var(--violet);font-weight:700}
+@media(max-width:420px){.ped-data{grid-template-columns:1fr}.ped-steps>li{padding:10px}.ped-formula,.ped-substitution,.ped-result{padding:9px}.ped-flow{flex-direction:column;align-items:stretch}.ped-flow>.ped-arrow{align-self:center;transform:rotate(90deg)}.ped-tile{flex:0 0 auto}.ped-map{font-size:16px}}
+.ped-bindings{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;margin-top:7px}
+.ped-bindings>span{display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #ded9fa;border-radius:7px;padding:4px 6px;overflow-wrap:anywhere}
